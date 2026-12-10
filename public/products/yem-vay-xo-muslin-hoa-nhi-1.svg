@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Yếm váy xô muslin hoa nhí">
+  <rect width="800" height="1000" fill="#fdf6ec"/>
+  <circle cx="120" cy="120" r="6" fill="#c93466" fill-opacity="0.25"/><circle cx="257" cy="331" r="9" fill="#c93466" fill-opacity="0.25"/><circle cx="394" cy="542" r="12" fill="#c93466" fill-opacity="0.25"/><circle cx="531" cy="753" r="6" fill="#c93466" fill-opacity="0.25"/><circle cx="668" cy="204" r="9" fill="#c93466" fill-opacity="0.25"/><circle cx="245" cy="415" r="12" fill="#c93466" fill-opacity="0.25"/><circle cx="382" cy="626" r="6" fill="#c93466" fill-opacity="0.25"/><circle cx="519" cy="837" r="9" fill="#c93466" fill-opacity="0.25"/><circle cx="656" cy="288" r="12" fill="#c93466" fill-opacity="0.25"/><circle cx="233" cy="499" r="6" fill="#c93466" fill-opacity="0.25"/><circle cx="370" cy="710" r="9" fill="#c93466" fill-opacity="0.25"/><circle cx="507" cy="161" r="12" fill="#c93466" fill-opacity="0.25"/><circle cx="644" cy="372" r="6" fill="#c93466" fill-opacity="0.25"/><circle cx="221" cy="583" r="9" fill="#c93466" fill-opacity="0.25"/>
+  <ellipse cx="400" cy="800" rx="250" ry="26" fill="#000" fill-opacity="0.05"/>
+  <g transform="">
+    <path d="M330 240 L370 225 Q400 255 430 225 L470 240 L480 400 Q560 560 610 740 L190 740 Q240 560 320 400 Z" fill="#f9cfdc" stroke="#ffffff" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M330 240 L370 225 Q400 255 430 225 L470 240 L480 400 Q560 560 610 740 L190 740 Q240 560 320 400 Z" fill="none" stroke="#c93466" stroke-opacity="0.45" stroke-width="4" stroke-dasharray="10 12" transform="translate(400 500) scale(0.93) translate(-400 -500)"/>
+    <circle cx="400" cy="500" r="34" fill="#ffffff" fill-opacity="0.85"/>
+    <text x="400" y="512" text-anchor="middle" font-family="Nunito, Segoe UI, Arial, sans-serif" font-size="30" fill="#c93466">♥</text>
+  </g>
+  <text x="400" y="900" text-anchor="middle" font-family="Nunito, Segoe UI, Arial, sans-serif" font-size="26" font-weight="800" fill="#167a62">Zakids</text>
+  <text x="400" y="935" text-anchor="middle" font-family="Nunito, Segoe UI, Arial, sans-serif" font-size="16" fill="#9a93a3">Ảnh minh hoạ — thay bằng ảnh chụp thật trong trang quản trị</text>
+</svg>

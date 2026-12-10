@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-label="Quà đầy tháng, thôi nôi">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e6dbf5"/>
+      <stop offset="100%" stop-color="#fdeef3"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="520" fill="url(#g)"/>
+  <circle cx="1010" cy="120" r="210" fill="#ffffff" fill-opacity="0.35"/>
+  <circle cx="880" cy="430" r="130" fill="#ffffff" fill-opacity="0.25"/>
+  <circle cx="1120" cy="420" r="60" fill="#ffffff" fill-opacity="0.4"/>
+  <text x="980" y="300" text-anchor="middle" font-size="150">🧸</text>
+  <text x="70" y="220" font-family="Nunito, Segoe UI, Arial, sans-serif" font-size="58" font-weight="800" fill="#5b3e8f">Quà đầy tháng, thôi nôi</text>
+  <text x="70" y="285" font-family="Nunito, Segoe UI, Arial, sans-serif" font-size="28" fill="#5b3e8f" fill-opacity="0.8">Gói quà miễn phí kèm thiệp viết tay</text>
+  <rect x="70" y="330" width="240" height="64" rx="32" fill="#5b3e8f"/>
+  <text x="190" y="372" text-anchor="middle" font-family="Nunito, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">Xem ngay</text>
+</svg>

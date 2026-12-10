@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Bộ sơ sinh dài tay sợi tre in gấu">
+  <rect width="800" height="1000" fill="#fdf6ec"/>
+  <circle cx="120" cy="120" r="6" fill="#d98b3a" fill-opacity="0.25"/><circle cx="257" cy="331" r="9" fill="#d98b3a" fill-opacity="0.25"/><circle cx="394" cy="542" r="12" fill="#d98b3a" fill-opacity="0.25"/><circle cx="531" cy="753" r="6" fill="#d98b3a" fill-opacity="0.25"/><circle cx="668" cy="204" r="9" fill="#d98b3a" fill-opacity="0.25"/><circle cx="245" cy="415" r="12" fill="#d98b3a" fill-opacity="0.25"/><circle cx="382" cy="626" r="6" fill="#d98b3a" fill-opacity="0.25"/><circle cx="519" cy="837" r="9" fill="#d98b3a" fill-opacity="0.25"/><circle cx="656" cy="288" r="12" fill="#d98b3a" fill-opacity="0.25"/><circle cx="233" cy="499" r="6" fill="#d98b3a" fill-opacity="0.25"/><circle cx="370" cy="710" r="9" fill="#d98b3a" fill-opacity="0.25"/><circle cx="507" cy="161" r="12" fill="#d98b3a" fill-opacity="0.25"/><circle cx="644" cy="372" r="6" fill="#d98b3a" fill-opacity="0.25"/><circle cx="221" cy="583" r="9" fill="#d98b3a" fill-opacity="0.25"/>
+  <ellipse cx="400" cy="800" rx="250" ry="26" fill="#000" fill-opacity="0.05"/>
+  <g transform="">
+    <path d="M300 220 L365 195 Q400 230 435 195 L500 220 L580 300 L540 345 L500 310 L500 470 L300 470 L300 310 L260 345 L220 300 Z M310 490 L490 490 L515 760 L420 760 L400 590 L380 760 L285 760 Z" fill="#fde2c4" stroke="#ffffff" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M300 220 L365 195 Q400 230 435 195 L500 220 L580 300 L540 345 L500 310 L500 470 L300 470 L300 310 L260 345 L220 300 Z M310 490 L490 490 L515 760 L420 760 L400 590 L380 760 L285 760 Z" fill="none" stroke="#d98b3a" stroke-opacity="0.45" stroke-width="4" stroke-dasharray="10 12" transform="translate(400 500) scale(0.93) translate(-400 -500)"/>
+    <circle cx="400" cy="500" r="34" fill="#ffffff" fill-opacity="0.85"/>
+    <text x="400" y="512" text-anchor="middle" font-family="Nunito, Segoe UI, Arial, sans-serif" font-size="30" fill="#d98b3a">♥</text>
+  </g>
+  <text x="400" y="900" text-anchor="middle" font-family="Nunito, Segoe UI, Arial, sans-serif" font-size="26" font-weight="800" fill="#167a62">Zakids</text>
+  <text x="400" y="935" text-anchor="middle" font-family="Nunito, Segoe UI, Arial, sans-serif" font-size="16" fill="#9a93a3">Ảnh minh hoạ — thay bằng ảnh chụp thật trong trang quản trị</text>
+</svg>

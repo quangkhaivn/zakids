@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+/*
+ * Bộ màu Zakids: pastel trên nền trắng ấm.
+ *
+ * - brand  (xanh mint đậm): nút chính, liên kết. Đủ đậm để chữ trắng trên nền
+ *   brand-500 vẫn đọc rõ (độ tương phản trên 4.5:1).
+ * - accent (hồng phấn): nhãn giảm giá, nút "Mua ngay", điểm nhấn cảm xúc.
+ * - cream  (vàng kem): nền khối cam kết, thẻ thông tin dịu mắt.
+ * - mint   (mint nhạt): nền minh hoạ, ô chọn tuổi.
+ */
+@theme {
+  --color-brand-50: #eefaf5;
+  --color-brand-100: #d4f2e6;
+  --color-brand-200: #a9e3cd;
+  --color-brand-300: #74ceb0;
+  --color-brand-500: #167a62;
+  --color-brand-600: #126a55;
+  --color-brand-700: #0f5847;
+  --color-brand-900: #0a3a2f;
+
+  --color-accent-50: #fff0f4;
+  --color-accent-100: #ffdbe5;
+  --color-accent-200: #ffbccd;
+  --color-accent-500: #c93466;
+  --color-accent-600: #ae2955;
+
+  --color-cream-50: #fffaf0;
+  --color-cream-100: #fff2d8;
+  --color-cream-200: #ffe6b3;
+
+  --color-mint-50: #f0fbf7;
+  --color-mint-100: #dcf5ec;
+  --color-sky-soft: #e6f3ff;
+  --color-pink-soft: #ffe8ef;
+
+  --color-ink: #2e2a33;
+  --color-muted: #6b6573;
+  --color-surface: #fffcf7;
+  --color-line: #efe6da;
+
+  --font-sans: var(--font-nunito), ui-rounded, ui-sans-serif, system-ui, sans-serif;
+
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-surface);
+  color: var(--color-ink);
+}
+
+/* Ẩn thanh cuộn ngang của các dải sản phẩm nhưng vẫn vuốt được */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Chừa chỗ cho thanh điều hướng cố định ở đáy màn hình điện thoại */
+@media (max-width: 1023px) {
+  body {
+    padding-bottom: calc(4rem + env(safe-area-inset-bottom));
+  }
+}

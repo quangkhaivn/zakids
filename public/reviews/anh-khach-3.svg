@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="Ảnh khách gửi">
+  <rect width="600" height="600" fill="#eefaf5"/>
+  <circle cx="300" cy="280" r="160" fill="#ffffff" fill-opacity="0.5"/>
+  <text x="300" y="340" text-anchor="middle" font-size="170">👶</text>
+  <text x="300" y="540" text-anchor="middle" font-family="Nunito, Segoe UI, Arial, sans-serif" font-size="22" fill="#6b6573">Ảnh minh hoạ của khách</text>
+</svg>
