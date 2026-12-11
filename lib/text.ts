@@ -54,7 +54,20 @@ export function buildProductSearchText(input: {
     }
   }
 
-  return boDau(phan.filter(Boolean).join(" ").replace(/\s+/g, " "));
+  // Bọc hai đầu bằng dấu cách để so khớp được theo cả từ (xem searchTokenPattern)
+  const words = tachTuKhoa(phan.filter(Boolean).join(" "));
+  return ` ${words.join(" ")} `;
+}
+
+/**
+ * Mẫu so khớp một từ khoá với cột searchText.
+ *
+ * Từ ngắn (≤ 3 ký tự) phải khớp nguyên từ: không thì "ngu" (ngủ) khớp cả
+ * "ngua" (ngứa) và "do" (đồ) khớp "doc", ra toàn kết quả lạc đề. Từ dài hơn
+ * khớp phần đầu từ, để khách gõ dở "cotto" hay "khoa" vẫn ra "cotton", "khoác".
+ */
+export function searchTokenPattern(token: string): string {
+  return token.length <= 3 ? ` ${token} ` : ` ${token}`;
 }
 
 /**

@@ -1,6 +1,6 @@
 import type { Prisma } from "@/lib/generated/prisma/client";
 import { AGE_GROUPS, GENDERS, OCCASIONS, sortSizes } from "@/lib/kids";
-import { boDau, tachTuKhoa } from "@/lib/text";
+import { boDau, searchTokenPattern, tachTuKhoa } from "@/lib/text";
 
 /**
  * Bộ lọc danh sách sản phẩm — dùng chung cho /san-pham, /danh-muc/[slug] và
@@ -219,7 +219,7 @@ export function buildCatalogWhere(
 
   if (filters.q) {
     const { tokens, ageGroups } = parseSearchQuery(filters.q);
-    for (const token of tokens) and.push({ searchText: { contains: token } });
+    for (const token of tokens) and.push({ searchText: { contains: searchTokenPattern(token) } });
     if (ageGroups.length > 0) and.push({ ageGroups: { hasSome: ageGroups } });
   }
 

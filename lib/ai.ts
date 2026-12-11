@@ -15,7 +15,7 @@ import {
   occasionLabel,
   sortSizes,
 } from "@/lib/kids";
-import { boDau } from "@/lib/text";
+import { boDau, searchTokenPattern } from "@/lib/text";
 
 /**
  * Trợ lý chat 24/7 của Zakids: trả lời câu hỏi về size, giao hàng, đổi trả
@@ -107,7 +107,7 @@ async function findCandidates(question: string): Promise<Candidate[]> {
           AND: [
             base,
             ...(ageGroups.length ? [{ ageGroups: { hasSome: ageGroups } }] : []),
-            { OR: tokens.map((token) => ({ searchText: { contains: token } })) },
+            { OR: tokens.map((token) => ({ searchText: { contains: searchTokenPattern(token) } })) },
           ],
         },
         orderBy: { soldCount: "desc" },
