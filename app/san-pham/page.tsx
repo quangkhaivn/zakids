@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { catalogCanonical } from "@/lib/seo";
 import CatalogView from "@/components/catalog/CatalogView";
 import { parseCatalogParams, type CatalogFilters } from "@/lib/catalog";
 import { AGE_GROUPS, GENDERS, OCCASIONS } from "@/lib/kids";
@@ -50,7 +51,7 @@ export async function generateMetadata(
 ): Promise<Metadata> {
   const filters = parseCatalogParams(await props.searchParams);
   const { title, description } = tieuDe(filters);
-  return { title, description, alternates: { canonical: "/san-pham" } };
+  return { title, description, alternates: { canonical: catalogCanonical(filters) } };
 }
 
 export default async function ProductsPage(props: PageProps<"/san-pham">) {

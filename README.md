@@ -126,6 +126,23 @@ số ngày đổi size, tài khoản ngân hàng), nhân viên và phân quyền
 - **GA4 / Meta Pixel:** `NEXT_PUBLIC_GA4_ID`, `NEXT_PUBLIC_FB_PIXEL_ID`. Website
   tự gửi sự kiện thêm vào giỏ và mua hàng.
 
+## SEO: sitemap.xml và robots.txt
+
+- `/sitemap.xml` tự liệt kê trang chủ, các trang lọc chính (bé gái, bé trai,
+  sơ sinh, từng nhóm tuổi, từng dịp, khuyến mãi), danh mục, sản phẩm kèm ảnh,
+  bài Góc của mẹ và trang chính sách. Sản phẩm mới có mặt ngay, không cần build lại.
+- `/robots.txt` chặn bot đọc trang quản trị, tài khoản, giỏ hàng, thanh toán,
+  tìm kiếm, tra cứu/đổi size, ảnh khách gửi, và các tổ hợp lọc theo
+  size/màu/giá/sắp xếp (trùng lặp nội dung).
+- **Khi `NEXT_PUBLIC_SITE_URL` chưa phải địa chỉ `https://`, robots.txt chặn
+  toàn bộ** để bản chạy thử không bị Google lập chỉ mục. Lên tên miền thật thì
+  đặt `NEXT_PUBLIC_SITE_URL=https://ten-mien` rồi build lại.
+- Sau khi chạy thật: vào Google Search Console → Sơ đồ trang web → gửi
+  `https://ten-mien/sitemap.xml`.
+
+Danh sách trang lọc chính nằm ở `CATALOG_LANDINGS` trong `lib/seo.ts`; các
+tổ hợp lọc khác khai canonical về `/san-pham`.
+
 ## Ảnh
 
 - Ảnh sản phẩm mẫu là SVG minh hoạ trong `public/products/`, thay bằng ảnh chụp
